@@ -11,16 +11,22 @@ cd zml2lido
 
 2. get the updates from github
 
-`git pull`
+```
+git pull
+```
 
 3. re-install the python stuff
 
-`pip install -e .`
+```
+pip install -e .
+```
 
 # Filter out elements
 ...can filter 'Literatur' or 'Inhalt' at the moment
 
-`lfilter -s -t Literatur -i inputfile`
+```
+lfilter -s -t Literatur -i inputfile
+```
 
 
 
