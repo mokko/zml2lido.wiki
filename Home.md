@@ -1,7 +1,7 @@
 Welcome to the zml2lido wiki!
 
 # Configuration file
-my config at $script_dir/lido.conf looks like this
+my config at $script_dir/sdata/lido.conf looks like this
 ```
 saxLib = r"C:\m3\SaxonHE10-5J\saxon-he-10.5.jar"
 ```
