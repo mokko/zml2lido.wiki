@@ -4,8 +4,10 @@ Welcome to the zml2lido wiki!
 
 1. go to the script dir. In my environment it is 'C:\m3\zml2lido'
 
-`cd something\something`
-`cd zml2lido`
+```
+cd something\something
+cd zml2lido
+```
 
 2. get the updates from github
 
