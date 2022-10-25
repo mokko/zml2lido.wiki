@@ -4,7 +4,6 @@ Welcome to the zml2lido wiki!
 my config at $script_dir/lido.conf looks like this
 ```
 saxLib = r"C:\m3\SaxonHE10-5J\saxon-he-10.5.jar"
-lidoXSD = r"C:\m3\zml2lido\zml2lido\data\xsd\lido-v1.0.xsd"
 ```
 
 # Update zml2lido
