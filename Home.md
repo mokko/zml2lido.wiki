@@ -2,12 +2,19 @@ Welcome to the zml2lido wiki!
 
 # Installation
 
+## Prerequisites
+- Python, including pip
+- git
+
+## Getting/Updating Python package from Github using git
+# Installation
+
 Only first time:
 > git clone https://github.com/mokko/zml2lido.git
 
 this step creates a new dir called zml2lido
 
-Updating files from git, assuming that git is already configured
+Updating files from git, assuming that zml2lido has already been cloned
 > cd zml2lido
 > git pull 
 
@@ -16,7 +23,7 @@ Install Python stuff (needs to be repeated with some more deeper updates)
 
 Install Saxon (java version) in dir of your choice and leave that dir in the configuration file
 
-# Configuration file
+## Configuration file
 $script_dir/sdata/lido.conf:
 ```
 saxLib = r"C:\m3\SaxonHE10-5J\saxon-he-10.5.jar"
