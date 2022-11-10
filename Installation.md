@@ -4,10 +4,10 @@
 - java
 - Saxon (java)
 
-Required Python packages should be installed by installer (during pip install, see below). 
-- MpApi (not installed automatically at the moment, see https://github.com/mokko/MpApi.git)
+Required Python packages should mostly be installed by installer (during `pip install`, see below). 
 - openpyxml (I will move code that requires this module to a separate module in the future)
 - PIL (I might move code that requires this module to a separate module in the future)
+- MpApi (not installed automatically at the moment, see https://github.com/mokko/MpApi.git)
 
 ## Getting/updating Python package from Github using git
 
@@ -31,6 +31,13 @@ Install Saxon (java version) in dir of your choice and leave that dir in the con
 only first time. We assume that java is in the path.
 
 ## Configuration file
+create a directory zml2lido/sdata
+> mkdir sdata
+
+The directory sdata is used to save lido files, also location for the config file.
+
+Make a config file with the location of saxon on your system. Here is how my config file looks:
+
 $script_dir/sdata/lido.conf:
 `saxLib = r"C:\m3\SaxonHE10-5J\saxon-he-10.5.jar"`
 
