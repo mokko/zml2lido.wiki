@@ -4,6 +4,8 @@
 - Python 3.9 or so, including pip
 - git
 
+Required Python packages should be installed by installer (during pip install, see below). 
+
 ## Getting/updating Python package from Github using git
 # Installation
 
