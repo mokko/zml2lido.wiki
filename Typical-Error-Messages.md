@@ -25,6 +25,6 @@ subprocess.CalledProcessError: Command 'java -Xmx1450m -jar C:\m3\SaxonHE10-5J\s
 ```
 Problem: Saxon couldn't reserve enough memory. 
 
-Solution: Turn off Outlook, Acrobat and unnecessary tabs in your browser before executing lido or saxon. Your computer seems to need at least 8GB memory at least on Windows.
+Solution: Turn off Outlook, Acrobat and unnecessary tabs in your browser before executing lido or saxon. Your computer seems to need at least physically 8GB memory (on Windows).
 
 Background: Currently, I reserve about 1,4GB memory when I call saxon (see -Xmx1450m option).
