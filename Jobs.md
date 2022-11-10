@@ -1,4 +1,4 @@
-This file describes the more important jobs described in the jobs.py file
+This file describes the more important jobs (as located in the jobs.py file)
 
 # DD - Debug
 1. convert input to lido 
