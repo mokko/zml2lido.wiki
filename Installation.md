@@ -31,7 +31,9 @@ Install Saxon (java version) in dir of your choice and leave that dir in the con
 only first time. We assume that java is in the path.
 
 ## Configuration file
+
 create a directory zml2lido/sdata
+
 > mkdir sdata
 
 The directory sdata is used to save lido files, also location for the config file.
