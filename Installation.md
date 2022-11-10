@@ -72,7 +72,7 @@ saxLib = r"C:\m3\SaxonHE10-5J\saxon-he-10.5.jar"
 # Test lido pipeline script
 > lido -h
 
-If there is a problem with the installation it reports an error; success if it shows options.
+If there is a problem with the installation it reports errors; success if it shows options.
 
 > C:\m3\zml2lido>lido -h
 > usage: lido [-h] [-c] -i INPUT -j JOB [-f] [-v]
