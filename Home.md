@@ -6,17 +6,11 @@ Python glue to make this transformation easier, process it further and check it.
 I am using the free version of Saxon command line style via Python's subprocess, so this script is not 
 particularly fast and has no low-level magic.
 
-# Running lido (pipeline script) from script dir
-
-1. go to the script_dir. 
-```
-> cd zml2lido
-```
-
-Use the script, typically something like this
-> lido -j smb -i C:\path\to\zml.xml
-or
-> lido -j smb -i C:\path\to\zml.xml -f
+The package includes a couple of helper scripts
+- lido: aka the pipeline script; main tool to make lido files
+- saxon: a tiny wrapper to trigger saxon to do xslt transformations from the command line
+- lfilter: weed out certain elements from your lido data
+- lvalidate: validate a LIDO file
 
 # Filter out elements
 ...can filter 'Literatur' or 'Inhalt' at the moment
