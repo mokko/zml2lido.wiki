@@ -13,4 +13,4 @@ This file describes the more important jobs (as located in the jobs.py file)
 4. Split result in individual files (in dir split)
 
 # Others
-There are old jobs which downloaded the resources (assets and resized them); since they are not actively in use any more; they are also no longer tested and will be removed to a different module/package soon.
+There are old jobs which downloaded the resources (assets) and resized them; since they are not actively in use anymore; they are also no longer tested and will be removed to a different module/package soon.
