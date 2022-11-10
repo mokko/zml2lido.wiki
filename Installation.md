@@ -25,7 +25,7 @@ Updating files from zml2lido git
 
 Install Python stuff (needs to be repeated with some more deeper updates)
 in script_dir:
-> pip install . -e
+> pip install -e .
 
 Install Saxon (java version) in dir of your choice and leave that dir in the configuration file
 only first time. We assume that java is in the path.
