@@ -5,6 +5,9 @@
 - Saxon (java)
 
 Required Python packages should be installed by installer (during pip install, see below). 
+- MpApi (not installed automatically at the moment, see https://github.com/mokko/MpApi.git)
+- openpyxml (I will move code that requires this module to a separate module in the future)
+- PIL (I might move code that requires this module to a separate module in the future)
 
 ## Getting/updating Python package from Github using git
 
