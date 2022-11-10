@@ -75,17 +75,15 @@ saxLib = r"C:\m3\SaxonHE10-5J\saxon-he-10.5.jar"
 If there is a problem with the installation it reports an error; success if it shows options.
 
 > C:\m3\zml2lido>lido -h
-`usage: lido [-h] [-c] -i INPUT -j JOB [-f] [-v]`
+> usage: lido [-h] [-c] -i INPUT -j JOB [-f] [-v]
+>
+> Little LIDO toolchain
 
-`Little LIDO toolchain`
-
-`optional arguments:`
-  `-h, --help            show this help message and exit`
-  `-c, --chunks          expect the input to be multiple precisely-named chunks`
-  `-i INPUT, --input INPUT`
-                        `zml input file`
-  `-j JOB, --job JOB     pick job (e.g. smb or dd)`
-  `-f, --force           force overwrite existing lido`
-  `-v, --validate        validate lido`
-
-
+> optional arguments:
+>  -h, --help            show this help message and exit
+>  -c, --chunks          expect the input to be multiple precisely-named chunks
+>  -i INPUT, --input INPUT
+>                        zml input file
+>  -j JOB, --job JOB     pick job (e.g. smb or dd)
+>  -f, --force           force overwrite existing lido
+>  -v, --validate        validate lido
