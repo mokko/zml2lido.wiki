@@ -22,5 +22,7 @@ Traceback (most recent call last):
 subprocess.CalledProcessError: Command 'java -Xmx1450m -jar C:\m3\SaxonHE10-5J\saxon-he-10.5.jar -s:C:\m3\zml2lido\sdata\ISL\20221026\ISL3Wege-join-group121396-links.lido.xml -xsl:C:\m3\zml2lido\zml2lido\data\xsl\splitLido.xsl -o:o.xml' returned non-zero exit status 1.
 ```
 Problem: Saxon couldn't reserve enough memory. 
+
 Solution: Turn off Outlook, Acrobat and unnecessary tabs in your browser before executing lido or saxon. Your computer seems to need at least 8GB memory at least on Windows.
+
 Background: Currently, I reserve about 1,4GB memory when I call saxon (see -Xmx1450m option).
