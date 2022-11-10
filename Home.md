@@ -3,7 +3,8 @@ Welcome to the zml2lido wiki!
 zml2lido is xslt script that converts Zetcom's MuseumPlus api interface to Lido 1.0. There is also some 
 Python glue to make this transformation easier, process it further and check it.
 
-I am using the free version of Saxon command line style, so this script is not particularly fast.
+I am using the free version of Saxon command line style via Python's subprocess, so this script is not 
+particularly fast and has no low-level magic.
 
 # Running lido (pipeline script) from script dir
 
