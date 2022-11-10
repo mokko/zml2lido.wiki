@@ -1,5 +1,7 @@
 
 # Error messages from Saxon
+
+## Not Memory
 ```
 java -Xmx1450m -jar C:\m3\SaxonHE10-5J\saxon-he-10.5.jar -s:C:\m3\zml2lido\sdata\ISL\20221026\ISL3Wege-join-group121396-links.lido.xml -xsl:C:\m3\zml2lido\zml2lido\data\xsl\splitLido.xsl -o:o.xml
 Error occurred during initialization of VM
