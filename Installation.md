@@ -28,7 +28,7 @@ in script_dir:
 > pip install -e .
 
 Install Saxon (java version) in dir of your choice and leave that dir in the configuration file
-only first time. We assume that java is in the path.
+only first time. I assume that java is in your path already.
 
 ## Configuration file
 
@@ -41,6 +41,7 @@ The directory sdata is used to save lido files, also location for the config fil
 Make a config file with the location of saxon on your system. Here is how my config file looks:
 
 $script_dir/sdata/lido.conf:
+
 `saxLib = r"C:\m3\SaxonHE10-5J\saxon-he-10.5.jar"`
 
 # Test lido pipeline script
