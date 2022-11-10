@@ -3,6 +3,7 @@
 ## Prerequisites
 - Python 3.9 or so, including pip
 - git
+- Saxon
 
 Required Python packages should be installed by installer (during pip install, see below). 
 
