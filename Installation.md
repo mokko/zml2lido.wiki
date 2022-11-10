@@ -15,7 +15,7 @@ Only first time:
 > git clone https://github.com/mokko/zml2lido.git
 
 This step creates a new dir called zml2lido. I call this dir script_dir.
-You will need to invoke the lido pipeline script typically in this directory.
+You will typically need to invoke the lido pipeline script in this directory.
 
 N.B.: the package has three different directories called zml2lido. Take the highest one in the directory.
 
