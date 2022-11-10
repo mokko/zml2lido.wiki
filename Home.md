@@ -13,9 +13,3 @@ The package includes a couple of helper scripts
 - saxon: a tiny wrapper to trigger saxon to do xslt transformations from the command line
 - lfilter: weed out certain elements from your lido data
 - lvalidate: validate a LIDO file
-
-# Filter out elements
-...can filter 'Literatur' or 'Inhalt' at the moment
-
-`lfilter -s -t Literatur -i inputfile`
-
