@@ -38,9 +38,6 @@ $script_dir/sdata/lido.conf:
 
 If there is a problem with the installation it reports an error; success if it shows options like this:
 
-# Test lido pipeline script
-> lido -h
-
 ```
  C:\m3\zml2lido>lido -h
  usage: lido [-h] [-c] -i INPUT -j JOB [-f] [-v]
