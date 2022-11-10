@@ -1,41 +1,9 @@
 Welcome to the zml2lido wiki!
 
-# Installation
+zml2lido is xslt script that converts Zetcom's MuseumPlus api interface to Lido 1.0. There is also some 
+Python glue to make this transformation easier, process it further and check it.
 
-## Prerequisites
-- Python 3.9 or so, including pip
-- git
-
-## Getting/updating Python package from Github using git
-# Installation
-
-Only first time:
-> git clone https://github.com/mokko/zml2lido.git
-
-This step creates a new dir called zml2lido. I call this dir script_dir.
-You will need to invoke lido typically in this directory.
-
-Updating files from zml2lido git, assuming that zml2lido has already been cloned
-> cd zml2lido # change to script_dir
-> git pull 
-
-Install Python stuff (needs to be repeated with some more deeper updates)
-in script_dir:
-> pip install . -e
-
-Install Saxon (java version) in dir of your choice and leave that dir in the configuration file
-only first time
-
-## Configuration file
-$script_dir/sdata/lido.conf:
-```
-saxLib = r"C:\m3\SaxonHE10-5J\saxon-he-10.5.jar"
-```
-
-# Test lido pipeline script
-> lido -h
-
-If there is a problem with the installation it reports an error; success if it shows options.
+I am using the free version of Saxon command line style, so this script is not particularly fast.
 
 # Running lido (pipeline script) from script dir
 
@@ -52,9 +20,7 @@ or
 # Filter out elements
 ...can filter 'Literatur' or 'Inhalt' at the moment
 
-```
-lfilter -s -t Literatur -i inputfile
-```
+`lfilter -s -t Literatur -i inputfile`
 
 #Typical Error Messages
 
