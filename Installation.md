@@ -78,7 +78,7 @@ If there is a problem with the installation it reports an error; success if it s
 > usage: lido [-h] [-c] -i INPUT -j JOB [-f] [-v]
 >
 > Little LIDO toolchain
-
+>
 > optional arguments:
 >  -h, --help            show this help message and exit
 >  -c, --chunks          expect the input to be multiple precisely-named chunks
