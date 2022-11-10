@@ -1,5 +1,3 @@
-# Installation
-
 ## Prerequisites
 - Python 3.9 or so, including pip
 - git
